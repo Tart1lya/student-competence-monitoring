@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<mxfile host="app.diagrams.net" modified="2026-12-01T18:30:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
   <diagram id="sequence-as-is" name="Sequence AS-IS">
     <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1020" math="0" shadow="0">
       <root>
