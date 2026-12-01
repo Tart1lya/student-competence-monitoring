@@ -1,0 +1,126 @@
+<mxGraphModel dx="2977" dy="1599" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" backgroundGradient="#ffffff" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;" value="Диаграмма деятельности TO-BE — мониторинг формирования компетенций" vertex="1">
+      <mxGeometry height="35" width="1100" x="50" y="8" as="geometry" />
+    </mxCell>
+    <mxCell id="lane_t" parent="1" style="swimlane;horizontal=1;startSize=42;html=1;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;fontFamily=Arial;fontSize=15;fontStyle=1;" value="Преподаватель" vertex="1">
+      <mxGeometry height="200" width="1100" x="50" y="55" as="geometry" />
+    </mxCell>
+    <mxCell id="actor_t" parent="lane_t" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="Преподаватель" vertex="1">
+      <mxGeometry height="88" width="90" x="30" y="60" as="geometry" />
+    </mxCell>
+    <mxCell id="b1" parent="lane_t" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="1. Вносит результаты оценивания" vertex="1">
+      <mxGeometry height="70" width="190" x="220" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="lane_m" parent="1" style="swimlane;horizontal=1;startSize=42;html=1;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;fontFamily=Arial;fontSize=15;fontStyle=1;" value="Moodle" vertex="1">
+      <mxGeometry height="200" width="1100" x="50" y="255" as="geometry" />
+    </mxCell>
+    <mxCell id="b2" parent="lane_m" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="2. Сохраняет результаты обучения" vertex="1">
+      <mxGeometry height="70" width="190" x="480" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="lane_sys" parent="1" style="swimlane;horizontal=1;startSize=42;html=1;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;fontFamily=Arial;fontSize=15;fontStyle=1;" value="Подсистема мониторинга" vertex="1">
+      <mxGeometry height="550" width="1100" x="50" y="455" as="geometry" />
+    </mxCell>
+    <mxCell id="b3" parent="lane_sys" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="3. Автоматически получает результаты из Moodle" vertex="1">
+      <mxGeometry height="75" width="200" x="180" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="b4" parent="lane_sys" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="4. Использует настроенную карту компетенций" vertex="1">
+      <mxGeometry height="75" width="200" x="420" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="b5" parent="lane_sys" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="5. Сопоставляет результаты с компетенциями" vertex="1">
+      <mxGeometry height="75" width="200" x="664" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="b6" parent="lane_sys" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="6. Рассчитывает показатели сформированности" vertex="1">
+      <mxGeometry height="75" width="200" x="900" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="b7" parent="lane_sys" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="7. Сохраняет результаты мониторинга" vertex="1">
+      <mxGeometry height="70" width="200" x="160" y="263" as="geometry" />
+    </mxCell>
+    <mxCell id="d" parent="lane_sys" style="rhombus;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="Уровень компетенции ниже порога?" vertex="1">
+      <mxGeometry height="100" width="200" x="479" y="333" as="geometry" />
+    </mxCell>
+    <mxCell id="b12" parent="lane_sys" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="12. Формирует предупреждение" vertex="1">
+      <mxGeometry height="75" width="190" x="856" y="241" as="geometry" />
+    </mxCell>
+    <mxCell id="flow12" edge="1" parent="lane_sys" source="d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="b12" value="Да">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="lane_s" parent="1" style="swimlane;horizontal=1;startSize=42;html=1;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;fontFamily=Arial;fontSize=15;fontStyle=1;" value="Студент" vertex="1">
+      <mxGeometry height="250" width="1100" x="50" y="1005" as="geometry" />
+    </mxCell>
+    <mxCell id="actor_s" parent="lane_s" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="Студент" vertex="1">
+      <mxGeometry height="88" width="90" x="30" y="60" as="geometry" />
+    </mxCell>
+    <mxCell id="b8" parent="lane_s" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="8. Обновляет личный прогресс" vertex="1">
+      <mxGeometry height="70" width="190" x="309" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="b9" parent="lane_s" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="9. Просматривает личный прогресс" vertex="1">
+      <mxGeometry height="70" width="190" x="575" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="lane_r" parent="1" style="swimlane;horizontal=1;startSize=42;html=1;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;fontFamily=Arial;fontSize=15;fontStyle=1;" value="Руководитель ОП" vertex="1">
+      <mxGeometry height="350" width="1100" x="50" y="1255" as="geometry" />
+    </mxCell>
+    <mxCell id="actor_r" parent="lane_r" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="Руководитель ОП" vertex="1">
+      <mxGeometry height="88" width="90" x="30" y="60" as="geometry" />
+    </mxCell>
+    <mxCell id="b10" parent="lane_r" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="10. Формирует сводную аналитику по ОП" vertex="1">
+      <mxGeometry height="75" width="210" x="155" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="b11" parent="lane_r" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="11. Просматривает отчёт по компетенциям" vertex="1">
+      <mxGeometry height="75" width="210" x="440" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="tScVDp2igsqSYVxZDW2_-32" parent="lane_r" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;strokeColor=#222222;fillColor=#FFFFFF;fontColor=#111111;" value="Конец" vertex="1">
+      <mxGeometry height="70" width="190" x="701" y="65" as="geometry" />
+    </mxCell>
+    <mxCell id="flow0" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="170.83" y="155" as="sourcePoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="flow1" edge="1" parent="1" source="b1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow2" edge="1" parent="1" source="b2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b3">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow3" edge="1" parent="1" source="b3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b4">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow4" edge="1" parent="1" source="b4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b5">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow5" edge="1" parent="1" source="b5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b6">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow6" edge="1" parent="1" source="b6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b7">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1050" y="666.2" />
+          <mxPoint x="310" y="666.2" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="flow7" edge="1" parent="1" source="b7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b8">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow8" edge="1" parent="1" source="b8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b9">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow9" edge="1" parent="1" source="b7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b10">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow10" edge="1" parent="1" source="b10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="b11">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow11" edge="1" parent="1" source="b7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;" target="d">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="flow13" edge="1" parent="1" source="d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.3;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="tScVDp2igsqSYVxZDW2_-32" value="Нет">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="804" y="1345" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+  </root>
+</mxGraphModel>
